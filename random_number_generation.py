@@ -40,7 +40,7 @@ for i in range(0, iterator - 1):
 for i in range(n):
  		x02 += ((c[i] - ei) ** 2) / ei
  
-# Print results
+# Print result
 print("Values of r:", r)
 print("Values of c (bin frequencies):", c)
 print("Value of Chi-Square statistic (x02):", x02)
@@ -53,4 +53,5 @@ plt.plot(r, label="Generated Sequence (r)")
 plt.xlabel("Index")
 plt.ylabel("Random Number")
 plt.title("LCG Generated Sequence")
+
 plt.legend()
