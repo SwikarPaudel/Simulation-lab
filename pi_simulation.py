@@ -108,7 +108,7 @@ if __name__ == "__main__":
         if len(sys.argv) > 1:
             number_of_drops = int(sys.argv[1])
         else:
-            number_of_drops = int(input("Enter the number of drops: "))
+            number_of_drops = int(input("Enter the number of drops : "))
 
         result = rain(number_of_drops, plot=True, dynamic=False)
 
